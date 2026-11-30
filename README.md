@@ -23,7 +23,7 @@ Agentic (automate)
 |11. cursor|e|||
 |12. claude code|c-a-e|claude||
 |13. codex|c||| // openai
-|14. [github copilot](/assistants/14-github-copilot/github-copilot.md)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
+|14. [**github** copilot](/assistants/14-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
 |15. gemini|e||c:jules| // google
 |16. [open code](/assistants/16-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
 |17. windsurf|e|||
@@ -54,7 +54,7 @@ Agentic (automate)
 |31. sora||
 |15. gemini|a-[w](https://gemini.google.com/app)|
 |32. microsoft [copilot **Chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
-|33. microsoft copilot **studio**|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
+|33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
 |34. leo ai|[w](brave://leo-ai/)|| // Brave
 |35. aider|c|
 |36. cline|c|
@@ -66,7 +66,7 @@ Use ai from inside e.g. windows, power bi, excel
 |tool|i/f|
 |---|---|
 |21. chatgpt||
-|32. microsoft [**m365** copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+|41. microsoft [**m365** copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |42. ms power apps||
 |43. softr||
 |44. mindstudio||
