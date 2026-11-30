@@ -3,10 +3,10 @@ Cheat sheets abouts AI assistants - GenAI
 
 Grouped into  
 * [1. developer-assistants](#1-developer-assistants)
-* [2. non-dev-assistants](#2-non-dev-assistants)
-  * [2a. vibe-coders](#2a-vibe-coders)
-  * [2b. creation-ai](#2b-creation-ai)
-  * [2c. productivity-ai](#2c-productivity-ai)
+* non-dev-assistants
+  * [2. vibe-coders](#2-non-dev-vibe-coder-assistants)
+  * [3. creational-ai](#3-non-dev-creational-ai-assistants)
+  * [4. productivity-ai](#4-non-dev-productivity-ai-assistants)
 
 ### abbreviations in columns
 * **prompt i/f** (interface): C-A-E-W = Cli-App-Extension-Web
@@ -53,9 +53,11 @@ Agentic (automate)
 |12. claude|a-[w](https://claude.ai)|
 |31. sora||
 |15. gemini|a-[w](https://gemini.google.com/app)|
-|32. leo ai|[w](brave://leo-ai/)|| // Brave
-|33. aider|c|
-|34. cline|c|
+|32. microsoft [copilot](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+|33. microsoft copilot **studio**|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
+|34. leo ai|[w](brave://leo-ai/)|| // Brave
+|35. aider|c|
+|36. cline|c|
 
 ### 4. non-dev **productivity**-ai-assistants
 
@@ -64,9 +66,11 @@ Use ai from inside e.g. windows, power bi, excel
 |tool|i/f|
 |---|---|
 |21. chatgpt||
-|41. microsoft copilot m365||
+|32. microsoft [m365 copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |42. ms power apps||
 |43. softr||
 |44. mindstudio||
+|45. botptress||
+|46. voiceflow||
 
 ---
