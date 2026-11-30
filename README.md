@@ -53,7 +53,7 @@ Agentic (automate)
 |12. claude|a-[w](https://claude.ai)|
 |31. sora||
 |15. gemini|a-[w](https://gemini.google.com/app)|
-|32. microsoft [copilot](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+|32. microsoft [copilot **Chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |33. microsoft copilot **studio**|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
 |34. leo ai|[w](brave://leo-ai/)|| // Brave
 |35. aider|c|
@@ -66,7 +66,7 @@ Use ai from inside e.g. windows, power bi, excel
 |tool|i/f|
 |---|---|
 |21. chatgpt||
-|32. microsoft [m365 copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+|32. microsoft [**m365** copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |42. ms power apps||
 |43. softr||
 |44. mindstudio||
