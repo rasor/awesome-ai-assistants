@@ -74,3 +74,8 @@ Use ai from inside e.g. windows, power bi, excel
 |46. voiceflow||
 
 ---
+
+# Assitant landscapes by company
+* [microsoft](/microsoft/Microsoft-Enterprise-AI-Architecture.md#complete-enterprise-architecture)
+
+---
