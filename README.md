@@ -78,6 +78,7 @@ Use ai from inside e.g. windows, power bi, excel
 # Assitant landscapes by company
 * [microsoft](/microsoft/Microsoft-Enterprise-AI-Architecture.md#complete-enterprise-architecture)
 * [google](/google/microsoft_vs_google_ai_architecture.md#equivalent-google-architecture)
+* [aws](/aws/microsoft_vs_aws_ai_architecture.md#assistant--2026-12-05t1920597096150000)
 * [aws](/aws/aws-ai-tools.md#4-comparing-microsoft-google-and-aws)
 
 ---
