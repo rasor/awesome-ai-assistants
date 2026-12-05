@@ -18,16 +18,17 @@ Grouped into
 Build apps with code
 Agentic (automate)  
 
-|tool|i/f|cli|agent|
-|---|---|---|---|
-|11. cursor|e|||
-|12. claude code|c-a-e|claude||
-|13. codex|c||| // openai
-|14. [**github** copilot](/assistants/14-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
-|15. gemini|e||c:jules| // google
-|16. [open code](/assistants/16-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
-|17. windsurf|e|||
-|18.|||c:devin|
+|.com|tool|i/f|cli|agent|
+|---|---|---|---|---|
+|x|11. [grok build](https://grok.com/news/cursor-is-now-grok-build) ([cursor](https://cursor.com/))|e|||
+|anthropic|12. claude code|c-a-e|claude||
+|openai|13. codex|c|||
+|microsoft|14. [**github** copilot](/assistants/14-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
+|google|15. gemini|e||c:jules|
+||16. [open code](/assistants/16-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
+|aws|17. [kiro](https://kiro.dev/ide/) ide|c-a-[e](https://kiro.dev/ide/)-[w](https://app.kiro.dev/home)|||
+||18. windsurf|e|||
+||19.|||c:devin|
 
 ### 2. non-dev **vibe-coder**-assistants
 
@@ -55,9 +56,11 @@ Agentic (automate)
 |15. gemini|a-[w](https://gemini.google.com/app)|
 |32. microsoft [copilot **Chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
-|34. leo ai|[w](brave://leo-ai/)|| // Brave
-|35. aider|c|
-|36. cline|c|
+|35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
+|34. grok||
+|36. leo ai|[w](brave://leo-ai/)|| // Brave
+|37. aider|c|
+|38. cline|c|
 
 ### 4. non-dev **productivity**-ai-assistants
 
