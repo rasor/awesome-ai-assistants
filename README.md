@@ -58,9 +58,10 @@ Agentic (automate)
 |33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
 |35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
 |34. grok||
-|36. leo ai|[w](brave://leo-ai/)|| // Brave
-|37. aider|c|
-|38. cline|c|
+|36. ask brave|[w](https://search.brave.com/ask)|| // Brave
+|37. leo ai (brave)|[w](brave://leo-ai/)|| // Brave
+|38. aider|c|
+|39. cline|c|
 
 ### 4. non-dev **productivity**-ai-assistants
 
