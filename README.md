@@ -26,7 +26,7 @@ Agentic (automate)
 |microsoft|14. [**github** copilot](/assistants/14-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
 |google|15. gemini|e||c:jules|
 ||16. [open code](/assistants/16-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
-|aws|17. [kiro](https://kiro.dev/ide/) ide|c-a-[e](https://kiro.dev/ide/)-[w](https://app.kiro.dev/home)|||
+|aws|17. [kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
 ||18. windsurf|e|||
 ||19.|||c:devin|
 
