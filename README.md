@@ -24,9 +24,9 @@ Agentic (automate)
 |anthropic|12. claude code|c-a-e|claude||
 |openai|13. codex|c|||
 |microsoft|14. [**github** copilot](/assistants/14-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
-|google|15. gemini|e||c:jules|
+|aws|15. [kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
 ||16. [open code](/assistants/16-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
-|aws|17. [kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
+|google|17. antigravity|[c-a](https://antigravity.google/download/)-[e](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity)|agy|c:jules|
 ||18. windsurf|e|||
 ||19.|||c:devin|
 
@@ -34,48 +34,49 @@ Agentic (automate)
 
 Build apps without coding
 
-|tool|i/f|
-|---|---|
-|21. chatgpt|a| // openai
-|22. loveable||
-|23. bolt.new||
-|24. v0||
-|25. base44||
-|26. replit||
+|.com|tool|i/f|
+|---|---|---|
+|openai|21. chatgpt|a|
+||22. loveable||
+||23. bolt.new||
+||24. v0||
+||25. base44||
+||26. replit||
+|google|27. ai studio|[w](https://aistudio.google.com/)|
 
 ### 3. non-dev **creational**-ai-assistants
 
 Build e.g. images  
 Agentic (automate)  
 
-|tool|i/f|
-|---|---|
-|21. chatgpt|a-w|
-|12. claude|a-[w](https://claude.ai)|
-|31. sora||
-|15. gemini|a-[w](https://gemini.google.com/app)|
-|32. microsoft [copilot **Chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
-|33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
-|35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
-|34. grok||
-|36. ask brave|[w](https://search.brave.com/ask)|| // Brave
-|37. leo ai (brave)|[w](brave://leo-ai/)|| // Brave
-|38. aider|c|
-|39. cline|c|
+|.com|tool|i/f|
+|---|---|---|
+|openai|21. chatgpt|a-w|
+|anthropic|12. claude|a-[w](https://claude.ai)|
+||31. sora||
+|google|15. gemini|a-[w](https://gemini.google.com/app)|
+|microsoft|32. microsoft [copilot **chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+|microsoft|33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
+|aws|35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
+|x|34. grok||
+||36. ask brave|[w](https://search.brave.com/ask)|| // Brave
+||37. leo ai (brave)|[w](brave://leo-ai/)|| // Brave
+||38. aider|c|
+||39. cline|c|
 
 ### 4. non-dev **productivity**-ai-assistants
 
 Use ai from inside e.g. windows, power bi, excel
 
-|tool|i/f|
-|---|---|
-|21. chatgpt||
-|41. microsoft [**m365** copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
-|42. ms power apps||
-|43. softr||
-|44. mindstudio||
-|45. botptress||
-|46. voiceflow||
+|.com|tool|i/f|
+|---|---|---|
+|openai|21. chatgpt||
+||41. microsoft [**m365** copilot](https://www.microsoft.com/en-us/copilot) (Work IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
+||42. ms power apps||
+||43. softr||
+||44. mindstudio||
+||45. botptress||
+||46. voiceflow||
 
 ---
 
