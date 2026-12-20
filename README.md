@@ -13,11 +13,11 @@ Grouped into **Companies**
 |---|---|---|---|
 ||c01. openai|chatgpt / codex|
 ||c02. anthropic|claude|
-||c03. microsoft|copilot|
-||c04. google|gemini|
-||c05. aws|kiro|
+||[c03.](./companies/c03-microsoft/) microsoft|copilot|
+||[c04.](./companies/c04-google/) google|gemini|
+||[c05.](./companies/c05-aws/) aws|kiro|
 ||c06. [alibaba](http://github.com/QwenLM)|qwen code|
-||c07. vercel|v0 / next.js||
+||[c07.](./companies/c07-vercel/) vercel|v0 / next.js||
 ||c08. x (twitter)|grok (cursor)|
 |y|c09. [anomalyco](https://github.com/anomalyco)|opencode
 |y|c10. [openclaw](https://github.com/openclaw)|
@@ -33,8 +33,9 @@ Grouped into **Companies**
 ||c20. brave|
 
 ### abbreviations in columns
-* **prompt i/f** (interface): C-A-E-W = Cli-App-Extension-Web
+* **prompt i/f** (interface): C-A-E-W-P = Cli-App-Extension-Web-Plugin
   * extension: e.g. VSCode extention
+  * plugin: e.g. plugin to other tools (e.g. claude)
 * **agent**: local-cloud
 
 ### 1. **developer**-assistants
@@ -49,6 +50,7 @@ Agentic (automate)
 |c03. microsoft|[**github** copilot](/assistants/c03-1-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
 |c04. google|antigravity|[c-a](https://antigravity.google/download/)-[e](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity)|agy|c:jules|
 |c05. aws|[kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
+|c07. vercel|vercel plugin|[p](https://github.com/vercel/vercel-plugin)|
 |c08. x|[grok build](https://grok.com/news/cursor-is-now-grok-build) ([cursor](https://cursor.com/))|e|||
 |c09. anomalyco|[open code](/assistants/c08-1-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
 |c11. cognition|windsurf|e||c:devin|
@@ -74,12 +76,13 @@ Agentic (automate)
 
 |.com|tool|i/f|
 |---|---|---|
-|c01. openai|21. chatgpt|a-w|
+|c01. openai|21. chatgpt|a-[w](https://chatgpt.com/)|
 |c02. anthropic|12. claude|a-[w](https://claude.ai)|
 |c03. microsoft|32. microsoft [copilot **chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |c03. microsoft|33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
 |c04. google|15. gemini|a-[w](https://gemini.google.com/app)|
 |c05. aws|35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
+|c07. vercel|v0.app|[w](https://v0.app/)|
 |c08. x|34. grok||
 |c12. aider|38. aider|c|
 |c20. brave|36. ask brave|[w](https://search.brave.com/ask)|| // Brave
