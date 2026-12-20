@@ -12,7 +12,7 @@ Grouped into **Companies**
 |oss|.com|known for|comments|
 |---|---|---|---|
 ||c01. openai|chatgpt / codex|
-||c02. anthropic|claude|
+||[c02.](./companies/c02-anthropic/) anthropic|claude|
 ||[c03.](./companies/c03-microsoft/) microsoft|copilot|
 ||[c04.](./companies/c04-google/) google|gemini|
 ||[c05.](./companies/c05-aws/) aws|kiro|

@@ -3,6 +3,8 @@
   * 2026-11 Vid: [Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam](https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/)
     * [YouTube 4:43](https://www.youtube.com/watch?v=rCx4SCd4N-s)
 * Claude
+  * List: [robonuggets classroom](https://www.skool.com/robonuggets-free/classroom)
+    * Youtube [same](https://www.youtube.com/@RoboNuggets)
   * 2026-08 Vid: [Claude Code Full Course](https://www.freecodecamp.org/news/claude-code-full-course/)
     * [YouTube 1:21](https://www.youtube.com/watch?v=7l6bXLAKyEI)
   * 2024-10 Vid: [Learn to Use Claude AI to Build Text Summarizers, Image Describers, and More](https://www.freecodecamp.org/news/learn-to-use-claude-ai/)
