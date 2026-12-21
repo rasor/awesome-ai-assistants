@@ -46,7 +46,7 @@ Agentic (automate)
 |.com|tool|i/f|cli|agent|
 |---|---|---|---|---|
 |c01. openai|codex|c|||
-|c02. anthropic|claude code|c-a-e|claude||
+|c02. anthropic|claude code|c-a-e-[w](https://claude.ai/code)|claude||
 |c03. microsoft|[**github** copilot](/assistants/c03-1-github-copilot/github-copilot.md) (X IQ)|[c](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)-[a](https://docs.github.com/en/copilot/how-tos/github-copilot-app)-e-w|copilot|l-[c](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent)|
 |c04. google|antigravity|[c-a](https://antigravity.google/download/)-[e](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity)|agy|c:jules|
 |c05. aws|[kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
@@ -77,7 +77,7 @@ Agentic (automate)
 |.com|tool|i/f|
 |---|---|---|
 |c01. openai|21. chatgpt|a-[w](https://chatgpt.com/)|
-|c02. anthropic|12. claude|a-[w](https://claude.ai)|
+|c02. anthropic|12. claude|a-[w](https://claude.ai/new)|
 |c03. microsoft|32. microsoft [copilot **chat**](https://www.microsoft.com/en-us/copilot) (Web IQ)|[a](https://www.microsoft.com/en-us/copilot/download-copilot-app)|
 |c03. microsoft|33. microsoft copilot **studio** (X IQ)|[a](https://www.microsoft.com/en-us/copilot/products/copilot-studio)| // build agents
 |c04. google|15. gemini|a-[w](https://gemini.google.com/app)|
