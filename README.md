@@ -19,18 +19,19 @@ Grouped into **Companies**
 ||c06. [alibaba](http://github.com/QwenLM)|qwen code|
 ||[c07.](./companies/c07-vercel/) vercel|v0 / next.js||
 ||c08. x (twitter)|grok (cursor)|
-|y|c09. [anomalyco](https://github.com/anomalyco)|opencode
-|y|c10. [openclaw](https://github.com/openclaw)|
-||c11. [cognition](https://cognition.com/)|devin / [windsurf](https://windsurf.me/)|
-||c12. [aider](https://github.com/Aider-AI)|
-||c13. [moonshot ai](https://github.com/moonshotai)|kimi code|
-||c14. [osaurus](https://github.com/osaurus-ai)||local llm|
-|y|c15. [nous research](https://github.com/nousresearch)|hermes agent|
-||c16. loveable|
-||c17. [stackblitz](https://github.com/stackblitz)|bolt.new|
-||c18. base44|
-||c19. replit|
-||c20. brave|
+||c09. meta|muse|
+|y|c10. [anomalyco](https://github.com/anomalyco)|opencode
+|y|c11. [openclaw](https://github.com/openclaw)|
+||c12. [cognition](https://cognition.com/)|devin / [windsurf](https://windsurf.me/)|
+||c13. [aider](https://github.com/Aider-AI)|
+||c14. [moonshot ai](https://github.com/moonshotai)|kimi code|
+||c15. [osaurus](https://github.com/osaurus-ai)||local llm|
+|y|c16. [nous research](https://github.com/nousresearch)|hermes agent|
+||c17. loveable|
+||c18. [stackblitz](https://github.com/stackblitz)|bolt.new|
+||c19. base44|
+||c20. replit|
+||c21. brave|
 
 ### abbreviations in columns
 * **prompt i/f** (interface): C-A-E-W-P = Cli-App-Extension-Web-Plugin
@@ -52,8 +53,8 @@ Agentic (automate)
 |c05. aws|[kiro](https://kiro.dev/ide/) ide|c-[a](https://kiro.dev/ide/)-[e](https://marketplace.visualstudio.com/items?itemName=kiro.kiro-for-vscode)-[w](https://app.kiro.dev/home)|||
 |c07. vercel|vercel plugin|[p](https://github.com/vercel/vercel-plugin)|
 |c08. x|[grok build](https://grok.com/news/cursor-is-now-grok-build) ([cursor](https://cursor.com/))|e|||
-|c09. anomalyco|[open code](/assistants/c08-1-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
-|c11. cognition|windsurf|e||c:devin|
+|c10. anomalyco|[open code](/assistants/c08-1-opencode/opencode.md)|[c](https://opencode.ai/docs/cli)-[w](https://opencode.ai/docs/cli/web/)|opencode||
+|c12. cognition|windsurf|e||c:devin|
 
 ### 2. non-dev **vibe-coder**-assistants
 
@@ -64,10 +65,10 @@ Build apps without coding
 |c01. openai|21. chatgpt|a|
 |c04. google|27. ai studio|[w](https://aistudio.google.com/)|
 |c07. vercel|24. v0||
-|c16. loveable|22. loveable||
-|c17. stackblitz|23. bolt.new||
-|c18. base44|25. base44||
-|c19. replit|26. replit||
+|c17. loveable|22. loveable||
+|c18. stackblitz|23. bolt.new||
+|c19. base44|25. base44||
+|c20. replit|26. replit||
 
 ### 3. non-dev **creational**-ai-assistants
 
@@ -84,9 +85,10 @@ Agentic (automate)
 |c05. aws|35. [kiro](https://kiro.dev/) crew|a-[w](https://app.kiro.dev/home)|
 |c07. vercel|v0.app|[w](https://v0.app/)|
 |c08. x|34. grok||
-|c12. aider|38. aider|c|
-|c20. brave|36. ask brave|[w](https://search.brave.com/ask)|| // Brave
-|c20. brave|37. leo ai (brave)|[w](brave://leo-ai/)|| // Brave
+|c09. meta|muse|[a](https://ai.meta.com/muse/download/)-[w](https://muse.ai/)|
+|c13. aider|38. aider|c|
+|c21. brave|36. ask brave|[w](https://search.brave.com/ask)|| // Brave
+|c21. brave|37. leo ai (brave)|[w](brave://leo-ai/)|| // Brave
 ||31. sora||
 ||39. cline|c|
 
